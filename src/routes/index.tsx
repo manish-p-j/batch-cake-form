@@ -424,17 +424,17 @@ function SuccessScreen({ onReset }: { onReset: () => void }) {
           <Check className="h-9 w-9" strokeWidth={2.5} />
         </div>
         <h1 className="mt-6 text-3xl font-semibold tracking-tight text-foreground">
-          Request sent!
+          Request sent to Sweet Bloom Bakery!
         </h1>
         <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
-          Thanks for choosing Sweet Bloom Bakery. We've received your custom
-          order details and will reply by email within 1–2 business days.
+          They'll respond with a quote within 24 hours. Check your text
+          messages for updates.
         </p>
         <button
           onClick={onReset}
           className="mt-8 h-12 w-full rounded-2xl bg-primary text-base font-semibold text-primary-foreground shadow-lg shadow-primary/20 transition active:scale-[0.99]"
         >
-          Submit another request
+          Back to Home
         </button>
       </div>
     </main>
